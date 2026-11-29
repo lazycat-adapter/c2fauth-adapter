@@ -66,8 +66,8 @@ application:
               downloadAnchor: true
 services:
   2fauth:
-    # upstream: docker.io/2fauth/2fauth:9.0.3@sha256:e1f42fa1a7641ae474c9a1fae03959d9ed25b726c5a7478ea2d043d27b928ef3
-    image: registry.lazycat.cloud/peter/2fauth/2fauth:d4165550eb234e6a
+    # upstream: docker.io/2fauth/2fauth:9.1.0@sha256:074270e6919c8f963f0760e33e8b9f829016928d6583850eb25ad58b9e2b3eff
+    image: registry.lazycat.cloud/peter/2fauth/2fauth:2946a00cf7db494d
     user: '1000'
     environment:
       - APP_NAME=2FAuth
