@@ -6,7 +6,7 @@ source:
     revision: b3180c84bb33cd410b768021b7ebd5c994a457a7
     tag: v9.1.0
 fingerprint: sha256:ace8a4d673c180dbf8575118134d0b8cd5c06ebe5e108b555f35b7d3362a04b8
-status: pending
+status: packaged
 images:
     - id: 2fauth
       source_ref: docker.io/2fauth/2fauth:9.1.0@sha256:074270e6919c8f963f0760e33e8b9f829016928d6583850eb25ad58b9e2b3eff
@@ -14,8 +14,8 @@ images:
       runtime_ref: registry.lazycat.cloud/peter/2fauth/2fauth:2946a00cf7db494d
 application:
     package: cloud.lazycat.app.c2fauth
-    version: 9.1.0
-    lpk_sha256: 7a00be027e1ec5d499af29c7d8608324187848317e6480d4fdc5303f812738de
+    version: 9.1.1
+    lpk_sha256: 2d24eb25f1ed08796386222a471faf35004eee8812034c105583137120955fb7
     changelog: |-
         Upstream 9.1.0
         ⚠️ This is a security release
@@ -45,7 +45,7 @@ application:
         #### Deprecated env vars
 
         - `BLOCK_OPTAUTH_IMAGELINK_FETCHING`
-packaged_at: 2026-11-29T20:28:06.24805749Z
+packaged_at: 2026-12-22T08:42:59.565312765Z
 reviews:
     - id: 23980
       source:
