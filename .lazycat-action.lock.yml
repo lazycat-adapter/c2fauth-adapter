@@ -6,7 +6,7 @@ source:
     revision: b3180c84bb33cd410b768021b7ebd5c994a457a7
     tag: v9.1.0
 fingerprint: sha256:ace8a4d673c180dbf8575118134d0b8cd5c06ebe5e108b555f35b7d3362a04b8
-status: submitted
+status: pending
 images:
     - id: 2fauth
       source_ref: docker.io/2fauth/2fauth:9.1.0@sha256:074270e6919c8f963f0760e33e8b9f829016928d6583850eb25ad58b9e2b3eff
