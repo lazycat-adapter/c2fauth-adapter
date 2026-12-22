@@ -26,9 +26,16 @@ on:
         description: 修复后重试已拒绝的源版本，须同时取消仅检查。
         type: boolean
         default: false
+      force-rebuild:
+        description: 适配器配置或图标更新后，强制重建当前源版本并递增版本号，须同时取消仅检查。
+        type: boolean
+        default: false
 permissions:
   contents: write
   pull-requests: write
+concurrency:
+  group: lazycat-adapter-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   update:
     uses: lazycat-adapter/lazycat-action/.github/workflows/lazycat.yml@v1
@@ -38,4 +45,5 @@ jobs:
       runner: ubuntu-24.04
       dry-run: ${{ github.event_name == 'push' || inputs.dry-run || false }}
       retry-rejected: ${{ github.event_name == 'workflow_dispatch' && inputs.retry-rejected || false }}
+      force-rebuild: ${{ github.event_name == 'workflow_dispatch' && inputs.force-rebuild || false }}
     secrets: inherit

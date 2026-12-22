@@ -1,5 +1,6 @@
 manifest: ./lzc-manifest.yml
 icon: ./icon.png
+deploy_params: ./lzc-deploy-params.yml
 pkgout: ./dist
 contentdir: ./content
 buildscript: python3 -B scripts/verify_package.py

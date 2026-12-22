@@ -68,7 +68,7 @@ services:
   2fauth:
     # upstream: docker.io/2fauth/2fauth:9.1.0@sha256:074270e6919c8f963f0760e33e8b9f829016928d6583850eb25ad58b9e2b3eff
     image: registry.lazycat.cloud/peter/2fauth/2fauth:2946a00cf7db494d
-    user: '1000'
+    user: '1000:1000'
     environment:
       - APP_NAME=2FAuth
       - APP_ENV=local
@@ -78,9 +78,13 @@ services:
       - DB_DATABASE=/2fauth/database.sqlite
     binds:
       - /lzcapp/var/data:/2fauth
+    setup_script: |
+      #!/bin/sh
+      set -eu
+      chown -R 1000:1000 /2fauth
     healthcheck:
       test: [CMD, wget, -q, -O, /dev/null, 'http://127.0.0.1:8000']
       interval: 20s
       timeout: 10s
       retries: 10
-      start_period: 45s
+      start_period: 180s
