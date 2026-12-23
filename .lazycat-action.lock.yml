@@ -6,7 +6,7 @@ source:
     revision: 22582d06b16c457b5e28521ea01f5df2de036686
     tag: v10.0.0
 fingerprint: sha256:585af6c1e1c0a16fb3130f4fed892f6c8485e320c747264384339d6dec8350d8
-status: packaged
+status: submitted
 images:
     - id: 2fauth
       source_ref: docker.io/2fauth/2fauth:10.0.0@sha256:9fe51aa354f673931d9794a74c625d94908fcb549e0b97c6bef8ef35a345c7b3
@@ -148,3 +148,17 @@ reviews:
       created_at: 2026-12-22T08:45:14.978Z
       submitted_at: 2026-12-22T08:45:15.092809613Z
       checked_at: 2026-12-23T05:50:47.794853936Z
+    - id: 25991
+      source:
+        kind: git
+        version: 10.0.0
+        ref: refs/tags/v10.0.0
+        revision: 22582d06b16c457b5e28521ea01f5df2de036686
+        tag: v10.0.0
+      fingerprint: sha256:585af6c1e1c0a16fb3130f4fed892f6c8485e320c747264384339d6dec8350d8
+      application_version: 10.0.0
+      lpk_sha256: 5d59d344ef50b8de4bce44bf78bee6544cd3a8737d2b8aa873d7ae0cd1365038
+      status: waiting
+      created_at: 2026-12-23T05:53:52.133Z
+      submitted_at: 2026-12-23T05:53:52.263846358Z
+      checked_at: 2026-12-23T05:53:52.263847167Z
